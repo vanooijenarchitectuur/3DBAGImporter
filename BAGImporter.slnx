@@ -6,4 +6,7 @@
   <Project Path="3DBAGImporter/BAGImporter.csproj" Id="994a22bd-daf2-44bc-b902-adf22ef9ca9d">
     <Platform Solution="*|x64" Project="x64" />
   </Project>
+  <Project Path="3DBAGImporter/BAGImporter.Revit2027.csproj" Id="2dc38de4-912c-46bd-9d42-2678ad9b668c">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
 </Solution>

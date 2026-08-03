@@ -12,7 +12,9 @@ GNU GPLv3 or later. The complete GPLv3 licence text is included in `LICENSE.txt`
 
 ## Development status
 
-Currently targeted at Revit 2026 on .NET 8. Revit 2027 requires a separate .NET 10 build.
+Revit 2026 uses the .NET 8 project `BAGImporter.csproj`. A separate .NET 10 project, `BAGImporter.Revit2027.csproj`, is prepared for Revit 2027.
+
+The Revit 2027 project must be built on a computer where Revit 2027 is installed, because its API assemblies are supplied by that installation.
 
 ## GitHub repository
 
