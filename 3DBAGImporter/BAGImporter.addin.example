@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>3DBAG Importer</Name>
+    <Assembly>VUL_HIER_HET_VOLLEDIGE_PAD_NAAR_BAGImporter.dll_IN</Assembly>
+    <AddInId>8D83C886-B739-4ACD-A9DB-1BC78F315B2A</AddInId>
+    <FullClassName>BAGImporter.UI.ExternalApplication</FullClassName>
+    <VendorId>BAG</VendorId>
+    <VendorDescription>Van Ooijen Architectuur</VendorDescription>
+  </AddIn>
+</RevitAddIns>

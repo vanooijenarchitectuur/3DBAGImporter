@@ -1,0 +1,9 @@
+# NuGet packages are restored from BAGImporter.csproj
+packages/
+
+# Visual Studio and build output
+.vs/
+3DBAGImporter/bin/
+3DBAGImporter/obj/
+3DBAGImporter/Installer/Output/
+3DBAGImporter/Installer/SourcePackage/

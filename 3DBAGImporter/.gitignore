@@ -1,0 +1,20 @@
+# Build output and IDE files
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+
+# NuGet cache and packages
+packages/
+
+# Local Revit deployment manifest: contains this computer's user path.
+BAGImporter.addin
+
+# Installer build output and temporary source packages
+Installer/Output/
+Installer/SourcePackage/
+
+# Revit-generated and temporary files
+*.pdb
+*.log
